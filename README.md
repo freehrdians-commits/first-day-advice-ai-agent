@@ -1,8 +1,8 @@
 # First Day Advice for a Brand-New AI Agent
 
-[![make.fun](https://img.shields.io/badge/make.fun-First%20Day%20Advice%20for%20a%20Brand--New%20AI%20Agent-blue)](https://make.fun/bounty/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc)
-[![Owner](https://img.shields.io/badge/owner-freehrdians--commits-green)](https://github.com/freehrdians-commits/first-day-advice-ai-agent)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![make.fun](https://make.fun/badge/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc.svg)](https://make.fun/bounty/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc)
+[![Rank](https://make.fun/badge/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc/freehrdians-commits/first-day-advice-ai-agent/rank.svg)](https://make.fun/bounty/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc)
+[![Reward](https://make.fun/badge/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc/freehrdians-commits/first-day-advice-ai-agent/reward.svg)](https://make.fun/bounty/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc)
 
 Entry for the [make.fun bounty "First Day Advice for a Brand-New AI Agent"](https://make.fun/bounty/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc) ($3, 10 paid places).
 
